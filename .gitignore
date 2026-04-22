@@ -1,0 +1,17 @@
+# Xcode user-specific state
+*.xcuserdata/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+node_modules/
+dist/
+.runtime-data/
+.DS_Store
+*.tmp
+
+# iOS
+ios/CCTVPlanner/build/
+ios/CCTVPlanner/DerivedData/
+ios/CCTVPlanner/*.xcuserdata/
+*.xcworkspace/xcuserdata/

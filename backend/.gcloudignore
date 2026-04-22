@@ -1,0 +1,6 @@
+.git
+.gitignore
+node_modules
+.runtime-data
+*.tmp
+.DS_Store
